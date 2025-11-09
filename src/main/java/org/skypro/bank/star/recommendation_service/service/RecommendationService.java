@@ -2,7 +2,7 @@ package org.skypro.bank.star.recommendation_service.service;
 
 import org.skypro.bank.star.recommendation_service.model.dto.RecommendationDTO;
 import org.skypro.bank.star.recommendation_service.model.dto.RecommendationResponse;
-import org.skypro.bank.star.recommendation_service.service.rule.RecommendationRuleSet;
+import org.skypro.bank.star.recommendation_service.rule.RecommendationRuleSet;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
