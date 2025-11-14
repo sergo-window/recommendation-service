@@ -1,4 +1,4 @@
-package org.skypro.bank.star.recommendation_service.rule;
+package org.skypro.bank.star.recommendation_service.service.rule;
 
 import org.skypro.bank.star.recommendation_service.model.dto.RecommendationDTO;
 import org.skypro.bank.star.recommendation_service.repository.UserDataRepository;

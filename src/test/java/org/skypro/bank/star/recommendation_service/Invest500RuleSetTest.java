@@ -6,7 +6,7 @@ import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 import org.skypro.bank.star.recommendation_service.repository.UserDataRepository;
-import org.skypro.bank.star.recommendation_service.rule.Invest500RuleSet;
+import org.skypro.bank.star.recommendation_service.service.rule.Invest500RuleSet;
 
 import java.math.BigDecimal;
 import java.util.Optional;
